@@ -1,0 +1,353 @@
+*{
+    margin: 0px;
+}
+body{
+    height: 7000px;
+}
+
+.headerone{
+    height: 50px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    border: 1px solid silver;
+}
+.env{
+    color: orangered;
+    margin-left: 70px;
+
+}
+.fdmap{
+    margin-left: 20px;
+    color: orangered;
+}
+.tabone{
+    height: 50px;
+    width: 250px;
+    border: 1px solid silver;
+    display: flex;
+    align-items: center;
+}
+#inf{
+    margin-left: 5px;
+    color: black;
+}
+#sunny{
+    margin-left: 5px;
+    color: black;
+}
+.facebook{
+    height: 35px;
+    width: 35px;
+    background-color: gainsboro;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: whitesmoke;
+}
+.twitter{
+    height: 35px;
+    width: 35px;
+    background-color: gainsboro;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: whitesmoke;
+    margin-left: 10px;
+}
+.linkedin{
+    height: 35px;
+    width: 35px;
+    background-color: gainsboro;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: whitesmoke;
+    margin-left: 10px;
+}
+.insta{
+    height: 35px;
+    width: 35px;
+    background-color: gainsboro;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: whitesmoke;
+    margin-left: 10px;
+}
+.icons{
+    display: flex;
+    margin-left: 600px;
+}
+.facebook:hover{
+    color: orangered;
+    background-color: black;
+}
+.twitter:hover{
+    color: orangered;
+    background-color: black;
+}
+.insta:hover{
+    color: orangered;
+    background-color: black;
+}
+.linkedin:hover{
+    color: orangered;
+    background-color: black;
+}
+
+.headertwo{
+    height: 90px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+}
+#villa{
+    margin-left: 70px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#villa:hover{
+    color: orangered;
+}
+.cato{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+.home:hover{
+    color: orangered;
+}
+#properties:hover{
+    color: orangered;
+}
+#properties{
+    margin-left: 40px;
+}
+#pd:hover{
+    color: orangered;
+}
+#pd{
+    margin-left: 40px;
+}
+#cu:hover{
+    color: orangered;
+}
+#cu{
+    margin-left: 40px;
+}
+.cal{
+    height: 35px;
+    width: 150px;
+    background-color: black;
+    border-radius: 20px;
+    margin-left: 40px;
+    display: flex;
+    align-items: center;
+}
+.calsym{
+    height: 35px;
+    width: 35px;
+    background-color: orangered;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: whitesmoke;
+}
+.calsym:hover{
+    background-color: forestgreen;
+}
+#sche{
+    font-size: small;
+    margin-left: 10px;
+}
+.cato{
+    margin-left: 470px;
+}
+.headingimg{
+    height: 300px;
+    width: 100%;
+    background-image: url("page-heading-bg.jpg");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.whity{
+    height: 50px;
+    width: 150px;
+    background-color: white;
+    padding: 6px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.whity:hover{
+    background-color: orangered;
+}
+.headingimg h1{
+    font-size: 45px;
+}
+.twoboxes{
+    margin-top: 100px;
+    display: flex;
+    /* justify-content: space-around; */
+}
+.boxone{
+    height: 600px;
+    width: 550px;
+    /* background-color: aquamarine; */
+    margin-left: 200px;
+}
+.boxtwo{
+    height: 550px;
+    width: 550px;
+    background-color: white;
+    border: 2px solid whitesmoke;
+    margin-left: 50px;
+}
+.hone{
+    margin-top: 15px;
+    font-weight: bolder;
+}
+#span{
+    color: orangered;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.sometxtone{
+    margin-top: 35px;
+}
+.tel{
+    height: 100px;
+    width: 300px;
+    /* background-color: plum; */
+    display: flex;
+    border: 1px solid whitesmoke;
+    margin-top: 50px;
+}
+.phonesym{
+    height: 100px;
+    width: 100px;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.phonephonesym{
+    height: 70px;
+    width: 70px;
+    /* background-color: burlywood; */
+    background-image: url("phone-icon.png");
+    background-size: cover;
+}
+.textboxone{
+    margin-top: 25px;
+}
+.email{
+    height: 100px;
+    width: 300px;
+    /* background-color: plum; */
+    display: flex;
+    border: 1px solid whitesmoke;
+    margin-top: 25px;
+}
+.emailsym{
+    height: 100px;
+    width: 100px;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.emailemailsym{
+    height: 50px;
+    width: 70px;
+    /* background-color: burlywood; */
+    background-image: url("email-icon.png");
+    background-size: contain;
+    
+}
+.textboxtwo{
+    margin-top: 25px;
+}
+#fn{
+    height: 30px;
+    width: 450px;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+#em{
+    height: 30px;
+    width: 450px;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+#sub{
+    height: 30px;
+    width: 450px;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.fn{
+    margin-top: 15px;
+}
+.ea{
+    margin-top: 15px;
+}
+.sub{
+    margin-top: 15px;
+}
+#msg{
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.btn{
+    height: 50px;
+    width: 150px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.loc{
+    margin-top: 50px;
+    margin-left: 250px;
+}
+.footer{
+    height: 70px;
+    width: 100%;
+    margin-top: 150px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
